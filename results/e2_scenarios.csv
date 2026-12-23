@@ -1,0 +1,5 @@
+config,completion_us,goodput_gbps,drops,retx_pkts,xoff_events,victim_nic_paused_us,victim_gbps,max_queue_mib,cnps
+lossy,9161,58.6,85503,97076,0,0,94.8,14.2,0
+lossy + DCQCN,8236,65.2,6265,7415,0,0,96.3,14.2,2566
+PFC,5369,100.0,0,0,1312,4133,19.9,12.9,0
+PFC + DCQCN,7416,72.4,0,0,201,293,93.8,12.9,2514

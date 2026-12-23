@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img">
+<title>Read completion time vs incast fan-in</title>
+<style>svg{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}.bg{fill:#fcfcfb}.t1{fill:#0b0b0b}.t2{fill:#52514e}.grid{stroke:#e4e3df}.axis{stroke:#9b9a95}.s0{stroke:#2a78d6}.f0{fill:#2a78d6}.s1{stroke:#eb6834}.f1{fill:#eb6834}.s2{stroke:#1baf7a}.f2{fill:#1baf7a}.s3{stroke:#eda100}.f3{fill:#eda100}.s4{stroke:#e87ba4}.f4{fill:#e87ba4}.s5{stroke:#008300}.f5{fill:#008300}@media (prefers-color-scheme: dark){.bg{fill:#1a1a19}.t1{fill:#f0efec}.t2{fill:#c3c2b7}.grid{stroke:#33332f}.axis{stroke:#6b6a64}.s0{stroke:#3987e5}.f0{fill:#3987e5}.s1{stroke:#d95926}.f1{fill:#d95926}.s2{stroke:#199e70}.f2{fill:#199e70}.s3{stroke:#c98500}.f3{fill:#c98500}.s4{stroke:#d55181}.f4{fill:#d55181}.s5{stroke:#0ca30c}.f5{fill:#0ca30c}}</style>
+<rect class="bg" width="760" height="380" rx="8"/>
+<text class="t1" x="72" y="24" font-size="15" font-weight="600">Read completion time vs incast fan-in</text>
+<text class="t2" x="72" y="42" font-size="12">Ideal at 100 Gb/s line rate is 2.7 ms</text>
+<rect class="f1" x="633" y="48" width="14" height="4" rx="2"/><text class="t2" x="652" y="53" font-size="12">PFC + DCQCN</text>
+<rect class="f0" x="586" y="48" width="14" height="4" rx="2"/><text class="t2" x="605" y="53" font-size="12">PFC</text>
+<line class="grid" x1="72" x2="736" y1="328.0" y2="328.0" stroke-width="1"/>
+<text class="t2" x="64" y="332.0" font-size="11" text-anchor="end">0</text>
+<line class="grid" x1="72" x2="736" y1="240.0" y2="240.0" stroke-width="1"/>
+<text class="t2" x="64" y="244.0" font-size="11" text-anchor="end">2</text>
+<line class="grid" x1="72" x2="736" y1="152.0" y2="152.0" stroke-width="1"/>
+<text class="t2" x="64" y="156.0" font-size="11" text-anchor="end">4</text>
+<line class="grid" x1="72" x2="736" y1="64.0" y2="64.0" stroke-width="1"/>
+<text class="t2" x="64" y="68.0" font-size="11" text-anchor="end">6</text>
+<line class="axis" x1="72.0" x2="72.0" y1="328" y2="332"/>
+<text class="t2" x="72.0" y="346" font-size="11" text-anchor="middle">2</text>
+<line class="axis" x1="204.8" x2="204.8" y1="328" y2="332"/>
+<text class="t2" x="204.8" y="346" font-size="11" text-anchor="middle">4</text>
+<line class="axis" x1="337.6" x2="337.6" y1="328" y2="332"/>
+<text class="t2" x="337.6" y="346" font-size="11" text-anchor="middle">8</text>
+<line class="axis" x1="470.4" x2="470.4" y1="328" y2="332"/>
+<text class="t2" x="470.4" y="346" font-size="11" text-anchor="middle">16</text>
+<line class="axis" x1="603.2" x2="603.2" y1="328" y2="332"/>
+<text class="t2" x="603.2" y="346" font-size="11" text-anchor="middle">32</text>
+<line class="axis" x1="736.0" x2="736.0" y1="328" y2="332"/>
+<text class="t2" x="736.0" y="346" font-size="11" text-anchor="middle">64</text>
+<line class="axis" x1="72" x2="736" y1="328" y2="328"/>
+<text class="t2" x="404.0" y="370" font-size="12" text-anchor="middle">fan-in N (log scale)</text>
+<text class="t2" transform="translate(16,196.0) rotate(-90)" font-size="12" text-anchor="middle">completion (ms)</text>
+<polyline class="s0" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="72.0,209.6 204.8,209.8 337.6,209.8 470.4,209.9 603.2,209.9 736.0,209.9"/>
+<circle class="f0 bgstroke" cx="72.0" cy="209.6" r="4"/>
+<circle class="f0 bgstroke" cx="204.8" cy="209.8" r="4"/>
+<circle class="f0 bgstroke" cx="337.6" cy="209.8" r="4"/>
+<circle class="f0 bgstroke" cx="470.4" cy="209.9" r="4"/>
+<circle class="f0 bgstroke" cx="603.2" cy="209.9" r="4"/>
+<circle class="f0 bgstroke" cx="736.0" cy="209.9" r="4"/>
+<polyline class="s1" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="72.0,194.1 204.8,137.6 337.6,115.3 470.4,138.9 603.2,166.9 736.0,182.7"/>
+<circle class="f1 bgstroke" cx="72.0" cy="194.1" r="4"/>
+<circle class="f1 bgstroke" cx="204.8" cy="137.6" r="4"/>
+<circle class="f1 bgstroke" cx="337.6" cy="115.3" r="4"/>
+<circle class="f1 bgstroke" cx="470.4" cy="138.9" r="4"/>
+<circle class="f1 bgstroke" cx="603.2" cy="166.9" r="4"/>
+<circle class="f1 bgstroke" cx="736.0" cy="182.7" r="4"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img">
+<title>Victim throughput vs XOFF threshold (alpha = 1/x)</title>
+<style>svg{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}.bg{fill:#fcfcfb}.t1{fill:#0b0b0b}.t2{fill:#52514e}.grid{stroke:#e4e3df}.axis{stroke:#9b9a95}.s0{stroke:#2a78d6}.f0{fill:#2a78d6}.s1{stroke:#eb6834}.f1{fill:#eb6834}.s2{stroke:#1baf7a}.f2{fill:#1baf7a}.s3{stroke:#eda100}.f3{fill:#eda100}.s4{stroke:#e87ba4}.f4{fill:#e87ba4}.s5{stroke:#008300}.f5{fill:#008300}@media (prefers-color-scheme: dark){.bg{fill:#1a1a19}.t1{fill:#f0efec}.t2{fill:#c3c2b7}.grid{stroke:#33332f}.axis{stroke:#6b6a64}.s0{stroke:#3987e5}.f0{fill:#3987e5}.s1{stroke:#d95926}.f1{fill:#d95926}.s2{stroke:#199e70}.f2{fill:#199e70}.s3{stroke:#c98500}.f3{fill:#c98500}.s4{stroke:#d55181}.f4{fill:#d55181}.s5{stroke:#0ca30c}.f5{fill:#0ca30c}}</style>
+<rect class="bg" width="760" height="380" rx="8"/>
+<text class="t1" x="72" y="24" font-size="15" font-weight="600">Victim throughput vs XOFF threshold (alpha = 1/x)</text>
+<rect class="f1" x="633" y="48" width="14" height="4" rx="2"/><text class="t2" x="652" y="53" font-size="12">PFC + DCQCN</text>
+<rect class="f0" x="586" y="48" width="14" height="4" rx="2"/><text class="t2" x="605" y="53" font-size="12">PFC</text>
+<line class="grid" x1="72" x2="736" y1="328.0" y2="328.0" stroke-width="1"/>
+<text class="t2" x="64" y="332.0" font-size="11" text-anchor="end">0</text>
+<line class="grid" x1="72" x2="736" y1="275.2" y2="275.2" stroke-width="1"/>
+<text class="t2" x="64" y="279.2" font-size="11" text-anchor="end">20</text>
+<line class="grid" x1="72" x2="736" y1="222.4" y2="222.4" stroke-width="1"/>
+<text class="t2" x="64" y="226.4" font-size="11" text-anchor="end">40</text>
+<line class="grid" x1="72" x2="736" y1="169.6" y2="169.6" stroke-width="1"/>
+<text class="t2" x="64" y="173.6" font-size="11" text-anchor="end">60</text>
+<line class="grid" x1="72" x2="736" y1="116.8" y2="116.8" stroke-width="1"/>
+<text class="t2" x="64" y="120.8" font-size="11" text-anchor="end">80</text>
+<line class="grid" x1="72" x2="736" y1="64.0" y2="64.0" stroke-width="1"/>
+<text class="t2" x="64" y="68.0" font-size="11" text-anchor="end">100</text>
+<line class="axis" x1="72.0" x2="72.0" y1="328" y2="332"/>
+<text class="t2" x="72.0" y="346" font-size="11" text-anchor="middle">2</text>
+<line class="axis" x1="238.0" x2="238.0" y1="328" y2="332"/>
+<text class="t2" x="238.0" y="346" font-size="11" text-anchor="middle">8</text>
+<line class="axis" x1="404.0" x2="404.0" y1="328" y2="332"/>
+<text class="t2" x="404.0" y="346" font-size="11" text-anchor="middle">32</text>
+<line class="axis" x1="570.0" x2="570.0" y1="328" y2="332"/>
+<text class="t2" x="570.0" y="346" font-size="11" text-anchor="middle">128</text>
+<line class="axis" x1="736.0" x2="736.0" y1="328" y2="332"/>
+<text class="t2" x="736.0" y="346" font-size="11" text-anchor="middle">512</text>
+<line class="axis" x1="72" x2="736" y1="328" y2="328"/>
+<text class="t2" x="404.0" y="370" font-size="12" text-anchor="middle">1/alpha (log scale; right = earlier XOFF)</text>
+<text class="t2" transform="translate(16,196.0) rotate(-90)" font-size="12" text-anchor="middle">victim Gb/s</text>
+<polyline class="s0" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="72.0,270.0 238.0,275.4 404.0,296.3 570.0,319.7 736.0,319.8"/>
+<circle class="f0 bgstroke" cx="72.0" cy="270.0" r="4"/>
+<circle class="f0 bgstroke" cx="238.0" cy="275.4" r="4"/>
+<circle class="f0 bgstroke" cx="404.0" cy="296.3" r="4"/>
+<circle class="f0 bgstroke" cx="570.0" cy="319.7" r="4"/>
+<circle class="f0 bgstroke" cx="736.0" cy="319.8" r="4"/>
+<polyline class="s1" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="72.0,78.4 238.0,80.4 404.0,86.7 570.0,105.1 736.0,116.6"/>
+<circle class="f1 bgstroke" cx="72.0" cy="78.4" r="4"/>
+<circle class="f1 bgstroke" cx="238.0" cy="80.4" r="4"/>
+<circle class="f1 bgstroke" cx="404.0" cy="86.7" r="4"/>
+<circle class="f1 bgstroke" cx="570.0" cy="105.1" r="4"/>
+<circle class="f1 bgstroke" cx="736.0" cy="116.6" r="4"/>
+</svg>

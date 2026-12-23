@@ -1,0 +1,9 @@
+alpha,mark_at,completion_us_mean,completion_us_min,completion_us_max,victim_gbps_mean,cnps_mean,drops
+1/8,enqueue,7687,7416,7912,93.9,2505,0
+1/8,dequeue,6743,6327,7004,93.2,1641,0
+1/32,enqueue,7887,7834,7951,91.7,2431,0
+1/32,dequeue,6968,6638,7176,92.5,1489,0
+1/128,enqueue,7879,7845,7941,83.7,2012,0
+1/128,dequeue,6756,6295,7007,92.1,1317,0
+1/512,enqueue,5610,5453,5773,80.0,840,0
+1/512,dequeue,5599,5444,5828,79.6,819,0
